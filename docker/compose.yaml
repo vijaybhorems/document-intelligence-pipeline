@@ -94,7 +94,7 @@ services:
     command: ["-scheme", "http", "-port", "4443", "-external-url", "http://gcs:4443", "-backend", "memory"]
 
   firestore:
-    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:590.0.0-emulators@sha256:ba2726407ae3654d11ffdcd2eff74879f46c2ce805a8caa554d690afb615e433
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.1-emulators@sha256:ddf9865dc8322104d50cf7b59988ca53c08c0953cee082d0536f35df51a90d38
     command: ["gcloud", "emulators", "firestore", "start", "--host-port=0.0.0.0:8085", "--quiet"]
     healthcheck:
       test: ["CMD", "curl", "-fs", "http://localhost:8085/"]
